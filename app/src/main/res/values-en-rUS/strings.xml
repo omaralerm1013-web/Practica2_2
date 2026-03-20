@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Practice2_2</string>
+    <string name="titulo">Practice 2.2</string>
+    <string name="alumno">Student: Omar Alejandro Román Muñoz</string>
+    <string name="texto">The story introduces Matt Murdock, a Hell\'s Kitchen lawyer who went blind due to an accident,
+        which enhanced his remaining four senses. At the beginning of the series, he gradually begins to fight as a vigilante
+        against crime during the nights, under the name of Daredevil. Suddenly, he discovers a criminal conspiracy led by Wilson Fisk.
+        Throughout the first season, you will accompany Daredevil in his fight against crime; on his way he will encounter problems,
+        but also allies who will help him save the feared neighborhood of Hell\'s Kitchen</string>
+</resources>

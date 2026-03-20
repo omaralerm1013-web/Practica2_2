@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">Prática2_2</string>
+        <string name="titulo">Prática 2.2</string>
+        <string name="alumno">Omar Alejandro Román Muñoz</string>
+        <string name="texto">A história apresenta Matt Murdock, um advogado de Hell\'s Kitchen, que ficou cego devido a um acidente,
+            o que aumentou seus quatro sentidos restantes. No início da série, ele começa gradualmente a lutar como um justiceiro
+            contra o crime durante a noite, sob o nome de Demolidor. De repente, ele descobre uma conspiração criminosa liderada por
+            Wilson Fisk. Ao longo da primeira temporada, você acompanhará o Demolidor em sua luta contra o crime; em seu caminho ele
+            encontrará problemas, mas também aliados que o ajudarão a salvar o temido bairro de Hell\'s Kitchen</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Practica2_2</string>
+    <string name="titulo">Practica 2.2</string>
+    <string name="alumno">Omar Alejandro Román Muñoz</string>
+    <string name="texto">La historia presenta a Matt Murdock, un abogado de Hells Kitchen,
+    quien quedó ciego debido a un accidente, lo cual incrementó sus cuatro sentidos restantes.
+    Al inicio de la serie, poco a poco comienza a luchar como un justiciero contra el crimen durante las noches, bajo el nombre de Daredevil.
+    De pronto, descubre una conspiración criminal dirigida por Wilson Fisk.
+        A lo largo de la primera temporada, acompañarás a Daredevil en su lucha contra el crimen, en su camino se encontrará con problemas,
+        pero también con aliados que le ayudarán a salvar el temido barrio de Hell’s Kitchen</string>>
+</resources>
